@@ -1,4 +1,4 @@
-# GitHub Assignment - Full Stack Application
+# Chat Application
 
 A modern full-stack web application with React frontend, Node.js/Express backend, MySQL database, and blockchain integration for secure message storage.
 
@@ -250,4 +250,4 @@ const response = await fetch('http://localhost:5000/api/messages/blockchain/stat
 `
 ---
 
-**Built with ❤️ using React, Node.js, Express, MySQL, and Blockchain technology**
+**Built with  using React, Node.js, Express, MySQL, and Blockchain technology**
